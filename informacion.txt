@@ -1,0 +1,12 @@
+
+Objetivo del proyecto:
+Aprender a usar git 
+
+Publico al que va dirigido:
+Alumnos del salon
+
+Tres caracteristicas principales:
+Aprender comandos
+Relacionar conceptos
+Entender
+
