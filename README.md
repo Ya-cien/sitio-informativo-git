@@ -8,3 +8,4 @@ Ejercicio Git
 Nombre del autor:
 Yamil Adrian Velarde Virgen
 
+--Proximas mejoras
